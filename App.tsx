@@ -6,7 +6,7 @@ import {SafeAreaProvider} from 'react-native-safe-area-context';
 import HomeScreen from './src/screens/HomeScreen';
 import EventDetailScreen from './src/screens/EventDetailScreen';
 import LanguageSelector from './src/components/LanguageSelector';
-import HeaderTitle from './src/components/HeaderTitle';
+import {useTranslation} from 'react-i18next';
 import './src/i18n';
 
 // Define the type for our stack navigator
@@ -18,6 +18,8 @@ type RootStackParamList = {
 const Stack = createStackNavigator<RootStackParamList>();
 
 const App = (): React.JSX.Element => {
+  const {t} = useTranslation();
+
   return (
     <SafeAreaProvider>
       <StatusBar barStyle="dark-content" />
@@ -27,7 +29,10 @@ const App = (): React.JSX.Element => {
             name="Home"
             component={HomeScreen}
             options={{
-              headerTitle: () => <HeaderTitle />,
+              title: t('home.title'),
+              headerTitleStyle: {
+                fontWeight: 'bold',
+              },
               headerRight: () => <LanguageSelector />,
             }}
           />
@@ -35,7 +40,7 @@ const App = (): React.JSX.Element => {
             name="EventDetail"
             component={EventDetailScreen}
             options={{
-              title: 'Event Details',
+              title: t('event.details'),
             }}
           />
         </Stack.Navigator>

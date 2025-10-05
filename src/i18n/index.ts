@@ -6,12 +6,13 @@ const resources = {
         translation: {
             home: {
                 title: 'Events Around',
-                subtitle: "What's happening around?",
+                subtitle: 'What\'s happening around?',
                 loading: 'Loading events...',
                 error: 'Failed to load events',
                 noEvents: 'No events found',
             },
             event: {
+                details: 'Event Details',
                 addToFavorites: 'Add to Favorites',
                 removeFromFavorites: 'Remove from Favorites',
                 openEvent: 'Open Event',
@@ -42,6 +43,7 @@ const resources = {
                 noEvents: 'No se encontraron eventos',
             },
             event: {
+                details: 'Detalles del Evento',
                 addToFavorites: 'Agregar a Favoritos',
                 removeFromFavorites: 'Quitar de Favoritos',
                 openEvent: 'Abrir Evento',
@@ -66,12 +68,13 @@ const resources = {
         translation: {
             home: {
                 title: 'Événements Autour',
-                subtitle: "Que se passe-t-il autour ?",
+                subtitle: 'Que se passe-t-il autour ?',
                 loading: 'Chargement des événements...',
                 error: 'Échec du chargement des événements',
                 noEvents: 'Aucun événement trouvé',
             },
             event: {
+                details: 'Détails de l\'Événement',
                 addToFavorites: 'Ajouter aux Favoris',
                 removeFromFavorites: 'Retirer des Favoris',
                 openEvent: 'Ouvrir l\'Événement',
